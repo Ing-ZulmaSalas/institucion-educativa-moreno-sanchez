@@ -1,0 +1,317 @@
+/* ======== ESTILOS GENERALES ======== */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  background-color: #f9fbfd; /* Fondo suave */
+  color: #1a2a4a; /* Azul oscuro institucional */
+}
+
+/* ======== ENCABEZADO ======== */
+header {
+  position: sticky;
+  top: 0; /* Se fija al inicio de la página */
+  z-index: 1000;
+  background: linear-gradient(135deg, #eaf3ff 0%, #e0ecff 100%);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+ .logo img {
+  height: 60px;
+  margin-right: 15px;
+  transition: transform 0.3s ease;
+}
+
+.logo img:hover {
+  transform: scale(1.1);
+}
+
+.logo-text h1 {
+  color: #1a2a4a;
+  font-size: 1.5rem;
+  margin: 0;
+}
+
+.logo-text .slogan {
+  font-size: 0.9rem;
+  color: #555;
+  margin-top: 5px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 5px;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  text-decoration: none;
+  color: #1a2a4a;
+  font-weight: 600;
+}
+
+nav {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+}
+
+nav ul li {
+  position: relative;
+}
+
+nav ul li a {
+  display: block;
+  padding: 12px 18px;
+  text-decoration: none;
+  color: #1a2a4a;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  border-radius: 8px;
+  position: relative;
+}
+
+nav ul li a::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #ff8c42, #0066cc);
+  border-radius: 2px;
+  transition: all 0.3s ease;
+  transform: translateX(-50%);
+}
+
+nav ul li a:hover::after {
+  width: 80%;
+}
+
+nav ul li a:hover {
+  background: rgba(255, 140, 66, 0.1);
+  color: #ff8c42;
+}
+
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: linear-gradient(135deg, #ffffff 0%, #f8fbff 100%);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  list-style: none;
+  padding: 12px 0;
+  margin: 8px 0 0 0;
+  z-index: 1000;
+  border-radius: 10px;
+  min-width: 200px;
+  border-top: 4px solid #ff8c42;
+  animation: slideDown 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.dropdown-menu li {
+  margin: 0;
+}
+
+.dropdown-menu li a {
+  padding: 12px 25px;
+  color: #1a2a4a;
+  white-space: nowrap;
+  display: flex;
+  align-items: center;
+  border-radius: 0;
+  font-weight: 500;
+  position: relative;
+}
+
+.dropdown-menu li a::before {
+  content: '→';
+  margin-right: 10px;
+  opacity: 0;
+  transition: all 0.3s ease;
+}
+
+.dropdown-menu li a:hover {
+  background: rgba(255, 140, 66, 0.15);
+  color: #ff8c42;
+  padding-left: 35px;
+}
+
+.dropdown-menu li a:hover::before {
+  opacity: 1;
+}
+
+.dropdown-menu li a:hover::after {
+  display: none;
+}
+
+.dropdown:hover .dropdown-menu {
+  display: block;
+}
+
+/* ======== SECCIÓN HISTORIA ======== */
+.historia {
+  padding: 60px 40px;
+  background-color: #ffffff;
+}
+
+.historia h2 {
+  font-size: 2em;
+  color: #1a2a4a;
+  margin-bottom: 30px;
+  text-align: left;
+}
+
+.historia-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.historia-text {
+  max-width: 48%;
+  text-align: left;
+}
+
+.historia-text p {
+  text-align: left;
+  max-width: 100%;
+  color: #1a2a4a;
+  margin: 0 0 20px 0;
+  line-height: 1.6;
+}
+
+
+.historia-images {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  justify-content: flex-end;
+  width: 48%;
+}
+
+.image-card {
+  position: relative;
+  width: 48%;
+  max-width: 320px;
+  overflow: hidden;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.image-card img {
+  width: 100%;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.image-card:hover img {
+  transform: scale(1.05);
+}
+
+.image-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 18px 20px;
+  background: rgba(26, 42, 74, 0.82);
+  color: #ffffff;
+  font-size: 0.95rem;
+  line-height: 1.4;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.image-card:hover .image-overlay {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.btn {
+  background-color: #ff8c42; /* Naranja cálido */
+  color: white;
+  padding: 12px 25px;
+  border-radius: 25px;
+  text-decoration: none;
+  transition: background-color 0.3s;
+}
+
+.btn:hover {
+  background-color: #e6762f;
+}
+
+/* ======== SECCIÓN VALORES ======== */
+.valores {
+  display: flex;
+  justify-content: space-around;
+  background-color: #eaf3ff;
+  padding: 40px 0;
+}
+
+.valor {
+  max-width: 20%;
+  text-align: center;
+}
+
+.valor h4 {
+  color: #ff8c42;
+  margin-bottom: 10px;
+}
+
+/* ======== PIE DE PÁGINA ======== */
+footer {
+  background-color: #1a2a4a;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+
+/* ======== MENÚ DE NAVEGACIÓN ======== */
+/* PARTE 3: ESTILOS DE LA NAVEGACIÓN PRINCIPAL */
+nav {
+  flex: 1; /* Ocupa todo el espacio disponible */
+  display: flex;
+  justify-content: flex-end; /* Alinea el menú a la derecha */
+}
+
+nav ul {
+  list-style: none; /* Elimina los puntos de lista */
+  display: flex; /* Pone los items en fila */
+  gap: 5px; /* Espacio pequeño entre items */
+  margin: 0; /* Elimina márgenes por defecto */
+  padding: 0; /* Elimina relleno por defecto */
+}
+
+nav a {
+  text-decoration: none; /* Quita el subrayado de los enlaces */
+  color: #1a2a4a; /* Azul oscuro institucional */
+  font-weight: 600; /* Texto más grueso y visible */
+}

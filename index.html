@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- Configuración básica del documento -->
+  <meta charset="UTF-8"> <!-- Permite usar caracteres especiales como acentos -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Hace la página responsive en móviles -->
+  <title>Institución Educativa Moreno Sánchez</title> <!-- Título que aparece en la pestaña del navegador -->
+  <link rel="stylesheet" href="css/index.css"> <!-- Vincula el archivo CSS de estilos -->
+</head>
+<body>
+
+  <!-- ========== SECCIÓN ENCABEZADO ========== -->
+  <!-- Contiene: Logo, nombre institución y menú de navegación principal -->
+  <header>
+    <!-- PARTE 1: LOGO Y NOMBRE DE LA INSTITUCIÓN -->
+    <!-- Div con clase "logo" que contiene la imagen y el título -->
+    <div class="logo">
+      <!-- Imagen del escudo/logo de la institución -->
+      <img src="img/LogoMS.png" alt="Escudo Moreno Sánchez">
+      <!-- Título principal de la institución -->
+      <h1>Institución Educativa Moreno Sánchez</h1>
+    </div>
+
+
+    <!-- PARTE 2: BARRA DE NAVEGACIÓN PRINCIPAL -->
+    <!-- Navegación con menú principal y submenús desplegables -->
+    <nav>
+      <ul>
+        <!-- Elemento 1: Enlace simple a Inicio -->
+        <li><a href="index.html">Inicio</a></li>
+        
+        <!-- Elemento 2: Menú Nosotros con dropdown (submenú) -->
+        <!-- La clase "dropdown" permite que aparezca un submenú al pasar el mouse -->
+        <li class="dropdown">
+          <a href="#">Nosotros ▾</a> <!-- El símbolo ▾ indica que hay un submenú -->
+          <!-- Submenú desplegable: aparece al hacer hover sobre "Nosotros" -->
+          <ul class="dropdown-menu">
+            <li><a href="Mision.html">Misión</a></li>
+            <li><a href="Vision.html">Visión</a></li>
+            <li><a href="Historia.html">Historia</a></li>
+            <li><a href="perfil.html">Perfil</a></li>
+            <li><a href="Instalaciones.html">Instalaciones</a></li>
+          </ul>
+        </li>
+        
+        <!-- Elemento 3: Menú Programas Académicos con dropdown (submenú) -->
+        <li class="dropdown">
+          <a href="#">Programas Académicos ▾</a> <!-- Indica que hay un submenú -->
+          <!-- Submenú con los programas ofrecidos -->
+          <ul class="dropdown-menu">
+            <li><a href="Preescolar.html">Preescolar</a></li>
+            <li><a href="Primaria.html">Primaria</a></li>
+            <li><a href="Segundaria.html">Secundaria</a></li>
+          </ul>
+        </li>
+        
+        
+        <!-- Elemento 4: Enlace simple a Servicios -->
+        <li><a href="Servicios.html">Servicios</a></li>
+        
+        <!-- Elemento 5: Enlace simple a Contacto -->
+        <li><a href="Contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ========== SECCIÓN CONTENIDO PRINCIPAL (MAIN) ========== -->
+  <main>
+    
+    <!-- PARTE 3: SECCIÓN HERO (Sección Principal) -->
+    <!-- Esta sección es lo primero que ven los visitantes: texto atractivo + video/imagen -->
+    <section class="hero">
+      
+      <!-- LADO IZQUIERDO: Texto y botones de acción -->
+      <div class="hero-text">
+        <!-- Título principal grande y llamativo -->
+        <h2>Educación que inspira, forma y transforma vida</h2>
+        
+        <!-- Texto descriptivo debajo del título -->
+        <p>En la Institución M.S impulsamos el aprendizaje integral, los valores y el desarrollo de habilidades para construir un mejor futuro.</p>
+
+        <!-- Contenedor de botones de acción -->
+        <div class="buttons">
+          <!-- Botón 1: Reproduce el himno del colegio (color naranja) -->
+          <button class="btn" onclick="reproducirAudio()">Himno del colegio</button>
+          
+          <!-- Elemento de audio oculto: el archivo de audio del himno -->
+          <!-- Se reproduce cuando se hace clic en el botón anterior -->
+          <audio id="miAudio" preload="auto" style="display:none;">
+            <source src="audio/SoyUnaGargola.mp3" type="audio/mpeg">
+            <source src="audio/SoyUnaGargola.mp3" type="audio/ogg">
+            Tu navegador no soporta el elemento de audio.
+          </audio>
+          
+          <!-- Botón 2: Enlace a programas académicos (color azul oscuro - estilo secundario) -->
+          <a href="#" class="btn secondary">Soy una Gargola</a>
+        </div>
+      </div>
+
+      <!-- LADO DERECHO: Video promocional de la institución -->
+      <div class="hero-image">
+        <!-- Video que se reproduce en la página con controles -->
+        <video controls width="100%" alt="Estudiantes en clase">
+          <source src="video/Colegio Moreno Sánchez - Video Promocional.mp4" type="video/mp4">
+          Tu navegador no soporta el elemento de video.
+        </video>
+      </div>
+    </section>
+
+    <!-- PARTE 4: SECCIÓN DE VALORES (4 tarjetas con información clave) -->
+    <!-- Muestra los 4 pilares principales de la institución con iconos y descripciones -->
+    <section class="valores">
+      
+      <!-- TARJETA 1: Formación Integral -->
+      <div class="valor valor-1"> <!-- valor-1 le da un color naranja específico -->
+        <div class="valor-icon">📚</div> <!-- Icono del libro -->
+        <h4>Formación Integral</h4>
+        <p>Desarrollamos el potencial académico, general y social.</p>
+      </div>
+      
+      <!-- TARJETA 2: Valores que transciendan -->
+      <div class="valor valor-2"> <!-- valor-2 le da un color azul específico -->
+        <div class="valor-icon">⭐</div> <!-- Icono de estrella -->
+        <h4>Valores que transciendan</h4>
+        <p>Educamos con respeto, responsabilidad y empatía.</p>
+      </div>
+      
+      <!-- TARJETA 3: Docentes comprometidos -->
+      <div class="valor valor-3"> <!-- valor-3 le da un color verde específico -->
+        <div class="valor-icon">👨‍🏫</div> <!-- Icono de profesor -->
+        <h4>Docentes comprometidos</h4>
+        <p>Profesionales para enseñar y guiar en su etapa escolar.</p>
+      </div>
+      
+      <!-- TARJETA 4: Ambiente seguro -->
+      <div class="valor valor-4"> <!-- valor-4 le da un color magenta/rosa específico -->
+        <div class="valor-icon">🛡️</div> <!-- Icono de escudo -->
+        <h4>Ambiente seguro</h4>
+        <p>Excelente ambiente diseñado para el bienestar y aprendizaje.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== SECCIÓN PIE DE PÁGINA (FOOTER) ========== -->
+  <!-- Contiene: Información de contacto, enlaces, redes sociales y derechos reservados -->
+  <footer>
+    <!-- PARTE 5: Contenedor principal del footer con 3 secciones -->
+    <div class="footer-content">
+      
+      <!-- SECCIÓN 1: CONTACTO -->
+      <div class="footer-section">
+        <h3>🏢 Contacto</h3>
+        
+        <!-- Item de contacto: Email -->
+        <div class="contact-item">
+          <span class="icon">📧</span> <!-- Icono de email -->
+          <span>institucionms@institucionms.edu.co</span>
+        </div>
+        
+        <!-- Item de contacto: Teléfono -->
+        <div class="contact-item">
+          <span class="icon">☎</span> <!-- Icono de teléfono -->
+          <span>(608) 742 2026</span>
+        </div>
+        
+        <!-- Item de contacto: Dirección -->
+        <div class="contact-item">
+          <span class="icon">📍</span> <!-- Icono de ubicación -->
+          <span>Carrera 12 # 25-18, Barrio Los Músicas</span>
+        </div>
+      </div>
+
+      <!-- SECCIÓN 2: ENLACES DE INFORMACIÓN -->
+      <div class="footer-section">
+        <h3>📄 Información</h3>
+        <!-- Lista de enlaces internos útiles -->
+        <ul class="footer-links">
+          <li><a href="#">Misión</a></li>
+          <li><a href="#">Visión</a></li>
+          <li><a href="#">Programas</a></li>
+          <li><a href="#">Servicios</a></li>
+        </ul>
+      </div>
+
+      <!-- SECCIÓN 3: REDES SOCIALES -->
+      <div class="footer-section">
+        <h3>🔗 Redes Sociales</h3>
+        <!-- Enlaces a redes sociales con iconos circulares -->
+        <div class="social-links">
+          <a href="#" class="social-icon" title="Facebook">f</a>
+          <a href="#" class="social-icon" title="Instagram">📷</a>
+          <a href="#" class="social-icon" title="Twitter">𝕏</a>
+          <a href="#" class="social-icon" title="YouTube">▶</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- PARTE 6: PARTE INFERIOR DEL FOOTER -->
+    <!-- Información de derechos de autor y redes sociales -->
+    <div class="footer-bottom">
+      <!-- Texto de derechos reservados -->
+      <p>&copy; 2026 Institución Educativa Moreno Sánchez. Todos los derechos reservados.</p>
+      <!-- Red social destacada -->
+      <p class="social-text">Síguenos: @InstitucionMS</p>
+    </div>
+  </footer>
+
+  <!-- ========== SECCIÓN JAVASCRIPT ========== -->
+  <!-- Script que maneja la funcionalidad de reproducir/pausar el himno del colegio -->
+  <script>
+    // Función que reproduce o pausa el audio del himno
+    function reproducirAudio() {
+      // Obtiene el elemento de audio por su ID "miAudio"
+      const audio = document.getElementById('miAudio');
+      
+      // Si el audio está pausado, lo reproduce
+      if (audio.paused) {
+        audio.play();
+      } else {
+        // Si está reproduciéndose, lo pausa y reinicia desde el inicio
+        audio.pause();
+        audio.currentTime = 0; // Reinicia el audio a los 0 segundos
+      }
+    }
+  </script>
+</body>
+</html>
+
+
+

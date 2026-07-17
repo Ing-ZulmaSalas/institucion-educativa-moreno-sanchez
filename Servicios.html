@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Servicios - Colegio Horizontes</title>
+  <link rel="stylesheet" href="css/servicios.css">
+</head>
+<body>
+  <!-- ======== ENCABEZADO ======== -->
+  <header>
+    <div class="logo">
+      <img src="img/LogoMS.png" alt="Escudo Moreno Sánchez">
+      <h1>Institución Educativa Moreno Sánchez</h1>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li class="dropdown">
+          <a href="Nosotros.html">Nosotros ▾</a>
+          <ul class="dropdown-menu">
+            <li><a href="Mision.html">Misión</a></li>
+            <li><a href="Vision.html">Visión</a></li>
+            <li><a href="Historia.html">Historia</a></li>
+          </ul>
+        </li>
+        <li class="dropdown">
+          <a href="#">Programas Académicos ▾</a>
+          <ul class="dropdown-menu">
+            <li><a href="Preescolar.html">Preescolar</a></li>
+            <li><a href="Primaria.html">Primaria</a></li>
+            <li><a href="Segundaria.html">Secundaria</a></li>
+          </ul>
+        </li>
+        <li><a href="Servicios.html">Servicios</a></li>
+        <li><a href="Contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ======== SECCIÓN SERVICIOS ======== -->
+  <main>
+    <section class="servicios">
+      <h2>Servicios</h2>
+      <p class="subtitulo">Pensados para el bienestar y desarrollo de nuestra comunidad educativa</p>
+
+      <div class="cards">
+        <div class="card">
+          <img src="img/Transporte.png" alt="Transporte Escolar" class="card-img">
+          <h3>Transporte Escolar</h3>
+          <p>Seguridad y comodidad para nuestros estudiantes.</p>
+        </div>
+        <div class="card">
+          <img src="img/Comedor.png" alt="Comedor Escolar" class="card-img">
+          <h3>Comedor Escolar</h3>
+          <p>Alimentación balanceada y saludable.</p>
+        </div>
+        <div class="card">
+          <img src="img/Deporte.png" alt="Actividades Extracurriculares" class="card-img">
+          <h3>Actividades Extracurriculares</h3>
+          <p>Deportes, arte, ciencia y mucho más.</p>
+        </div>
+        <div class="card">
+          <img src="img/Apoyo.png" alt="Apoyo Psicopedagógico" class="card-img">
+          <h3>Apoyo Psicopedagógico</h3>
+          <p>Acompañamiento integral para su desarrollo.</p>
+        </div>
+        <div class="card">
+          <img src="img/Bibloteca.png" alt="Biblioteca" class="card-img">
+          <h3>Biblioteca</h3>
+          <p>Recursos y espacios para fomentar la lectura.</p>
+        </div>
+        <div class="card">
+          <img src="img/Virtual.png" alt="Plataforma Virtual" class="card-img">
+          <h3>Plataforma Virtual</h3>
+          <p>Comunicación y seguimiento académico en línea.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======== PIE DE PÁGINA ======== -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>🏢 Contacto</h3>
+        <div class="contact-item">
+          <span class="icon">📧</span>
+          <span>contacto@colegiohorizontes.edu.co</span>
+        </div>
+        <div class="contact-item">
+          <span class="icon">☎</span>
+          <span>(608) 742 2026</span>
+        </div>
+        <div class="contact-item">
+          <span class="icon">📍</span>
+          <span>Tunja, Boyacá</span>
+        </div>
+      </div>
+      <div class="footer-section">
+        <h3>📄 Información</h3>
+        <ul class="footer-links">
+          <li><a href="Mision.html">Misión</a></li>
+          <li><a href="Vision.html">Visión</a></li>
+          <li><a href="ProgramasAcademicos.html">Programas</a></li>
+          <li><a href="Servicios.html">Servicios</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h3>🔗 Redes Sociales</h3>
+        <div class="social-links">
+          <a href="#" class="social-icon" title="Facebook">f</a>
+          <a href="#" class="social-icon" title="Instagram">📷</a>
+          <a href="#" class="social-icon" title="Twitter">𝕏</a>
+          <a href="#" class="social-icon" title="YouTube">▶</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Institución Educativa Moreno Sánchez. Todos los derechos reservados.</p>
+      <p class="social-text">Síguenos: @ColegioHorizontes</p>
+    </div>
+  </footer>
+
+  <!-- ======== MODAL PARA IMAGENES ======== -->
+  <div id="imageModal" class="modal">
+    <span class="modal-close">&times;</span>
+    <img id="modalImage" src="" alt="">
+  </div>
+
+  <script>
+    const modal = document.getElementById('imageModal');
+    const modalImage = document.getElementById('modalImage');
+    const modalClose = document.querySelector('.modal-close');
+    const cardImages = document.querySelectorAll('.card-img');
+
+    cardImages.forEach(img => {
+      img.style.cursor = 'pointer';
+      img.addEventListener('click', function() {
+        modal.style.display = 'block';
+        modalImage.src = this.src;
+        modalImage.alt = this.alt;
+      });
+    });
+
+    modalClose.addEventListener('click', function() {
+      modal.style.display = 'none';
+    });
+
+    window.addEventListener('click', function(event) {
+      if (event.target === modal) {
+        modal.style.display = 'none';
+      }
+    });
+  </script>
+</body>
+</html>

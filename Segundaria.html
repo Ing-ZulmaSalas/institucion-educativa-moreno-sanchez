@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bachillerato - Programas Académicos</title>
+  <link rel="stylesheet" href="css/segundaria.css">
+  <style>
+    .horarios-section {
+      padding: 60px 40px;
+      background-color: #f0f7ff;
+      text-align: center;
+    }
+    .horarios-section h3 {
+      color: #1a2a4a;
+      font-size: 2rem;
+      margin-bottom: 30px;
+      position: relative;
+    }
+    .horarios-section h3::after {
+      content: '';
+      display: block;
+      width: 60px;
+      height: 4px;
+      background: #ff8c42;
+      margin: 10px auto 0;
+      border-radius: 2px;
+    }
+    .table-container {
+      max-width: 1000px;
+      margin: 0 auto;
+      overflow-x: auto;
+      border-radius: 15px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    }
+    .schedule-table {
+      width: 100%;
+      border-collapse: collapse;
+      background: white;
+    }
+    .schedule-table th {
+      background: linear-gradient(135deg, #1a2a4a 0%, #25395f 100%);
+      color: white;
+      padding: 20px;
+      text-transform: uppercase;
+      font-size: 0.9rem;
+      letter-spacing: 1px;
+    }
+    .schedule-table td {
+      padding: 15px;
+      border-bottom: 1px solid #eef2f7;
+      color: #444;
+    }
+    .schedule-table tr:nth-child(even) { background-color: #f8fbff; }
+    .schedule-table .time-col {
+      font-weight: bold;
+      color: #ff8c42;
+      background-color: #fffaf5;
+      width: 150px;
+    }
+  </style>
+</head>
+<body>
+  <!-- ======== ENCABEZADO ======== -->
+  <header>
+    <div class="logo">
+      <img src="img/LogoMS.png" alt="Escudo Moreno Sánchez">
+      <div class="logo-text">
+        <h1>Institución Educativa Moreno Sánchez</h1>
+        <p class="slogan">Formando hoy, líderes del mañana</p>
+      </div>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li class="dropdown">
+          <a href="#">Nosotros ▾</a>
+          <ul class="dropdown-menu">
+            <li><a href="Mision.html">Misión</a></li>
+            <li><a href="Vision.html">Visión</a></li>
+            <li><a href="Historia.html">Historia</a></li>
+          </ul>
+        </li>
+        <li class="dropdown">
+          <a href="#">Programas Académicos ▾</a>
+          <ul class="dropdown-menu">
+            <li><a href="Preescolar.html">Preescolar</a></li>
+            <li><a href="Primaria.html">Primaria</a></li>
+            <li><a href="Segundaria.html">Secundaria</a></li>
+          </ul>
+        </li>
+        <li><a href="Servicios.html">Servicios</a></li>
+        <li><a href="Contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ======== SECCIÓN BACHILLERATO ======== -->
+  <main>
+    <section class="bachillerato">
+      <h2>Bachillerato</h2>
+      <p class="descripcion">
+        Preparamos líderes con pensamiento crítico, competencias y visión global para un futuro lleno de oportunidades.
+      </p>
+
+      <ul class="lista">
+        <li>Formación académica avanzada</li>
+        <li>Orientación vocacional</li>
+        <li>Proyectos de impacto social</li>
+        <li>Tecnología e innovación</li>
+      </ul>
+
+      <div class="detalles">
+        <div class="detalle">
+          <h3>1° - 3° semestre</h3>
+        </div>
+        <div class="detalle">
+          <h3>Preparación para la universidad</h3>
+        </div>
+        <div class="detalle">
+          <h3>Liderazgo y valores</h3>
+        </div>
+        <div class="detalle">
+          <h3>Visión de futuro</h3>
+        </div>
+      </div>
+
+      <!-- Nueva sección de Horarios -->
+      <section class="horarios-section">
+        <h3>Horario Académico Secundaria</h3>
+        <div class="table-container">
+          <table class="schedule-table">
+            <thead>
+              <tr>
+                <th>Hora</th>
+                <th>Lunes</th>
+                <th>Martes</th>
+                <th>Miércoles</th>
+                <th>Jueves</th>
+                <th>Viernes</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="time-col">07:00 - 10:00</td>
+                <td>Cálculo / Álgebra</td>
+                <td>Física Química</td>
+                <td>Filosofía</td>
+                <td>Literatura</td>
+                <td>Inglés Avanzado</td>
+              </tr>
+              <tr>
+                <td class="time-col">10:00 - 10:45</td>
+                <td colspan="5" style="background: #eaf3ff; font-weight: bold;">Receso Estudiantil</td>
+              </tr>
+              <tr>
+                <td class="time-col">10:45 - 14:00</td>
+                <td>Ciencias Políticas</td>
+                <td>Programación</td>
+                <td>Cátedra de Paz</td>
+                <td>Dibujo Técnico</td>
+                <td>Proyecto de Vida</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <!-- ======== PIE DE PÁGINA ======== -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>🏢 Contacto</h3>
+        <div class="contact-item">
+          <span class="icon">📧</span>
+          <span>institucionms@institucionms.edu.co</span>
+        </div>
+        <div class="contact-item">
+          <span class="icon">☎</span>
+          <span>(608) 742 2026</span>
+        </div>
+        <div class="contact-item">
+          <span class="icon">📍</span>
+          <span>Carrera 12 # 25-18, Barrio Los Músicas</span>
+        </div>
+      </div>
+      <div class="footer-section">
+        <h3>📄 Información</h3>
+        <ul class="footer-links">
+          <li><a href="Mision.html">Misión</a></li>
+          <li><a href="Vision.html">Visión</a></li>
+          <li><a href="Historia.html">Historia</a></li>
+          <li><a href="Servicios.html">Servicios</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h3>🔗 Redes Sociales</h3>
+        <div class="social-links">
+          <a href="#" class="social-icon" title="Facebook">f</a>
+          <a href="#" class="social-icon" title="Instagram">📷</a>
+          <a href="#" class="social-icon" title="Twitter">𝕏</a>
+          <a href="#" class="social-icon" title="YouTube">▶</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Institución Educativa Moreno Sánchez. Todos los derechos reservados.</p>
+      <p class="social-text">Síguenos: @InstitucionMS</p>
+    </div>
+  </footer>
+</body>
+</html>

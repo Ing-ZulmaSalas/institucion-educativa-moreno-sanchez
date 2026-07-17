@@ -1,0 +1,572 @@
+/* ======== ESTILOS GENERALES ======== */
+/* Define la fuente, el color base del texto y el fondo general de la página */
+body {
+  font-family: 'Segoe UI', sans-serif; /* Tipo de letra elegante y moderna */
+  margin: 0; /* Elimina márgenes por defecto del navegador */
+  background-color: #f9fbfd; /* Fondo muy suave casi blanco con tono azul claro */
+  color: #1a2a4a; /* Azul oscuro para buena legibilidad del texto */
+}
+
+/* ======== ENCABEZADO (HEADER) ======== */
+/* PARTE 1: ESTILOS DEL CONTENEDOR PRINCIPAL DEL HEADER */
+header {
+  position: sticky;
+  top: 0; /* Se fija al inicio de la página */
+  z-index: 1000; /* Se coloca encima de otros elementos */
+  /* Gradiente lineal que va de azul claro a azul un poco más oscuro */
+  background: linear-gradient(135deg, #eaf3ff 0%, #e0ecff 100%);
+  display: flex; /* Coloca logo y nav lado a lado */
+  justify-content: space-between; /* Logo a la izquierda, nav a la derecha */
+  align-items: center; /* Centra verticalmente */
+  padding: 15px 40px; /* Espacio interior */
+  /* Sombra suave debajo del header */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+}
+
+/* ======== LOGO Y NOMBRE DE LA INSTITUCIÓN ======== */
+/* PARTE 2: ESTILOS DEL LOGO Y TÍTULO */
+.logo {
+  display: flex; /* Coloca imagen y texto lado a lado */
+  align-items: center; /* Los centra verticalmente */
+}
+
+.logo img {
+  height: 60px; /* Altura del escudo */
+  margin-right: 15px; /* Espacio entre el escudo y el texto */
+  transition: transform 0.3s ease; /* Anima la transformación suavemente */
+}
+
+/* Efecto al pasar el mouse sobre el logo */
+.logo img:hover {
+  transform: scale(1.1); /* Agranda el logo un 10% */
+}
+
+.logo h1 {
+  color: #1a2a4a; /* Azul oscuro institucional */
+  font-size: 1.5rem; /* Tamaño grande */
+  margin: 0; /* Elimina espacios por defecto */
+}
+
+/* ======== MENÚ DE NAVEGACIÓN ======== */
+/* PARTE 3: ESTILOS DE LA NAVEGACIÓN PRINCIPAL */
+nav {
+  flex: 1; /* Ocupa todo el espacio disponible */
+  display: flex;
+  justify-content: flex-end; /* Alinea el menú a la derecha */
+}
+
+nav ul {
+  list-style: none; /* Elimina los puntos de lista */
+  display: flex; /* Pone los items en fila */
+  gap: 5px; /* Espacio pequeño entre items */
+  margin: 0; /* Elimina márgenes por defecto */
+  padding: 0; /* Elimina relleno por defecto */
+}
+
+nav a {
+  text-decoration: none; /* Quita el subrayado de los enlaces */
+  color: #1a2a4a; /* Azul oscuro institucional */
+  font-weight: 600; /* Texto más grueso y visible */
+}
+
+/* ======== SECCIÓN PRINCIPAL (HERO) ======== */
+/* PARTE 4: ESTILOS DE LA SECCIÓN HERO (TEXTO + VIDEO) */
+.hero {
+  display: flex; /* Coloca texto y video lado a lado */
+  justify-content: space-between; /* Espacio entre ellos */
+  align-items: center; /* Los centra verticalmente */
+  padding: 60px 40px; /* Espacio interior generoso */
+  background-color: #ffffff; /* Fondo blanco limpio */
+}
+
+/* ======== TEXTO PRINCIPAL DEL HERO ======== */
+/* PARTE 5: ESTILOS DEL CONTENEDOR DE TEXTO */
+.hero-text {
+  max-width: 48%; /* Ocupa menos de la mitad del ancho para dejar espacio al video */
+}
+
+.hero-text h2 {
+  color: #1a2a4a; /* Azul oscuro */
+  font-size: 2rem; /* Título grande y llamativo */
+  line-height: 1.2; /* Espaciado entre líneas compacto */
+  margin-bottom: 20px; /* Espacio debajo del título */
+  letter-spacing: 0.02em; /* Espaciado entre letras para elegancia */
+  max-width: 90%; /* Límite de ancho para mejor lectura */
+}
+
+.hero-text p {
+  margin: 20px 0; /* Espacio arriba y abajo */
+  line-height: 1.6; /* Espaciado generoso entre líneas para lectura cómoda */
+}
+
+/* ======== BOTONES DE ACCIÓN ======== */
+/* PARTE 6: ESTILOS DE LOS BOTONES */
+.buttons .btn {
+  background-color: #ff8c42; /* Naranja cálido que destaca */
+  color: white; /* Texto blanco para contraste */
+  padding: 10px 20px; /* Espacio interior del botón */
+  border-radius: 25px; /* Bordes redondeados para aspecto moderno */
+  text-decoration: none; /* Quita subrayado */
+  margin-right: 10px; /* Espacio entre botones */
+  transition: background-color 0.3s; /* Anima el cambio de color suavemente */
+}
+
+/* Efecto al pasar el mouse sobre el botón principal */
+.buttons .btn:hover {
+  background-color: #e6762f; /* Naranja más oscuro */
+}
+
+/* Botón secundario con color diferente */
+.btn.secondary {
+  background-color: #1a2a4a; /* Azul oscuro institucional */
+}
+
+/* ======== VIDEO PRINCIPAL ======== */
+/* PARTE 7: ESTILOS DEL CONTENEDOR DE VIDEO */
+.hero-image {
+  position: relative;
+  max-width: 50%; /* Ocupa la otra mitad del ancho */
+  width: 100%; /* Ocupa todo el ancho disponible */
+  margin: 0 auto;
+}
+
+.hero-image video {
+  width: 100%; /* Ocupa todo el ancho del contenedor */
+  height: auto; /* La altura se ajusta automáticamente */
+  display: block;
+  border-radius: 10px; /* Bordes redondeados */
+  object-fit: cover; /* Ajusta el video sin deformarlo */
+}
+
+/* Texto superpuesto sobre la imagen (no se usa pero está disponible) */
+.overlay {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  color: white;
+  background-color: rgba(26, 42, 74, 0.7); /* Fondo semitransparente azul oscuro */
+  padding: 15px;
+  border-radius: 8px;
+}
+
+/* ======== SECCIÓN DE VALORES ======== */
+/* PARTE 8: ESTILOS DEL CONTENEDOR DE LAS 4 TARJETAS DE VALORES */
+.valores {
+  display: flex; /* Coloca las tarjetas en fila */
+  justify-content: space-around; /* Distribuye el espacio entre tarjetas */
+  gap: 20px; /* Espacio entre tarjetas */
+  /* Gradiente sutil de fondo que mejora la presentación */
+  background: linear-gradient(135deg, #f5f9ff 0%, #f0f7ff 100%);
+  padding: 60px 40px; /* Espacio interior generoso */
+  flex-wrap: wrap; /* Las tarjetas se adaptan a pantallas pequeñas */
+}
+
+/* PARTE 9: ESTILOS INDIVIDUALES DE CADA TARJETA */
+.valor {
+  flex: 1; /* Todas las tarjetas tienen igual tamaño flexible */
+  min-width: 220px; /* Ancho mínimo para no ser demasiado pequeñas */
+  max-width: 250px; /* Ancho máximo para no ser demasiado grandes */
+  text-align: center; /* Centra el contenido */
+  padding: 30px; /* Espacio interior */
+  background: white; /* Fondo blanco para destacar */
+  border-radius: 15px; /* Bordes redondeados modernos */
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08); /* Sombra suave */
+  /* Anima cambios de propiedad suavemente con efecto de rebote */
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  border-left: 5px solid #ff8c42; /* Borde naranja a la izquierda */
+  position: relative;
+  overflow: hidden; /* Oculta los elementos que sobresalen */
+}
+
+/* Efecto de fondo radiante detrás de la tarjeta */
+.valor::before {
+  content: ''; /* Crea un elemento invisible */
+  position: absolute;
+  top: -50%;
+  right: -50%;
+  width: 200px;
+  height: 200px;
+  /* Gradiente circular naranja semitransparente */
+  background: radial-gradient(circle, rgba(255, 140, 66, 0.1) 0%, transparent 70%);
+  border-radius: 50%;
+  transition: all 0.6s ease;
+}
+
+/* Efecto al pasar el mouse sobre la tarjeta */
+.valor:hover {
+  transform: translateY(-15px) scale(1.05); /* Sube y agranda un poco */
+  box-shadow: 0 15px 40px rgba(255, 140, 66, 0.2); /* Sombra más pronunciada */
+}
+
+/* Mueve el efecto de fondo al hacer hover */
+.valor:hover::before {
+  top: -25%;
+  right: -25%;
+}
+
+/* PARTE 10: ESTILOS DEL ICONO EN CADA TARJETA */
+.valor-icon {
+  font-size: 3rem; /* Icono muy grande */
+  margin-bottom: 15px; /* Espacio debajo del icono */
+  display: inline-block;
+  transition: transform 0.4s ease; /* Anima la transformación */
+  z-index: 1; /* Se coloca encima del fondo */
+  position: relative;
+}
+
+/* Efecto del icono al pasar el mouse */
+.valor:hover .valor-icon {
+  transform: scale(1.2) rotate(10deg); /* Agranda y rota el icono */
+}
+
+/* PARTE 11: ESTILOS DEL TÍTULO DE CADA TARJETA */
+.valor h4 {
+  color: #1a2a4a; /* Azul oscuro */
+  font-size: 1.3rem; /* Tamaño grande y legible */
+  margin-bottom: 15px; /* Espacio debajo */
+  font-weight: 700; /* Texto muy grueso */
+  position: relative;
+  z-index: 1; /* Se coloca encima de otros elementos */
+}
+
+/* PARTE 12: ESTILOS DEL PÁRRAFO DE DESCRIPCIÓN */
+.valor p {
+  color: #555; /* Gris oscuro para buen contraste */
+  line-height: 1.6; /* Espaciado cómodo entre líneas */
+  font-size: 0.95rem; /* Tamaño ligeramente más pequeño */
+  position: relative;
+  z-index: 1; /* Se coloca encima de otros elementos */
+}
+
+/* ======== COLORES DIFERENCIADOS POR TARJETA ======== */
+/* PARTE 13: CADA TARJETA TIENE UN COLOR DIFERENTE EN EL BORDE */
+.valor-1 {
+  border-left-color: #ff8c42; /* Naranja */
+}
+
+.valor-2 {
+  border-left-color: #0066cc; /* Azul */
+}
+
+.valor-3 {
+  border-left-color: #00b366; /* Verde */
+}
+
+.valor-4 {
+  border-left-color: #cc3366; /* Magenta/Rosa */
+}
+
+/* La sombra del hover tiene el color correspondiente */
+.valor-1:hover {
+  box-shadow: 0 15px 40px rgba(255, 140, 66, 0.25); /* Naranja */
+}
+
+.valor-2:hover {
+  box-shadow: 0 15px 40px rgba(0, 102, 204, 0.25); /* Azul */
+}
+
+.valor-3:hover {
+  box-shadow: 0 15px 40px rgba(0, 179, 102, 0.25); /* Verde */
+}
+
+.valor-4:hover {
+  box-shadow: 0 15px 40px rgba(204, 51, 102, 0.25); /* Rosa */
+}
+
+/* ======== PIE DE PÁGINA (FOOTER) ======== */
+/* PARTE 14: ESTILOS DEL CONTENEDOR PRINCIPAL DEL FOOTER */
+footer {
+  /* Gradiente oscuro que va de azul oscuro a casi negro */
+  background: linear-gradient(135deg, #1a2a4a 0%, #0d1929 100%);
+  color: white; /* Todo el texto es blanco */
+  padding: 60px 40px 30px; /* Espacio interior generoso */
+  border-top: 5px solid #ff8c42; /* Borde naranja superior que lo diferencia */
+  margin-top: 80px; /* Espacio arriba del footer */
+}
+
+/* PARTE 15: CONTENEDOR DE LAS 3 SECCIONES DEL FOOTER */
+.footer-content {
+  display: flex; /* Coloca las secciones lado a lado */
+  justify-content: space-around; /* Distribuye el espacio entre ellas */
+  gap: 40px; /* Espacio entre secciones */
+  max-width: 1200px; /* Límite de ancho máximo */
+  margin: 0 auto 40px; /* Centra y deja espacio debajo */
+  flex-wrap: wrap; /* Secciones se adaptan a pantallas pequeñas */
+}
+
+/* PARTE 16: CADA SECCIÓN DEL FOOTER */
+.footer-section {
+  flex: 1; /* Todas tienen igual tamaño flexible */
+  min-width: 250px; /* Ancho mínimo para legibilidad */
+}
+
+/* PARTE 17: TÍTULOS DE LAS SECCIONES DEL FOOTER */
+.footer-section h3 {
+  font-size: 1.3rem; /* Título grande */
+  margin-bottom: 20px; /* Espacio debajo */
+  color: #ff8c42; /* Naranja institucional */
+  border-bottom: 2px solid rgba(255, 140, 66, 0.3); /* Línea naranja suave */
+  padding-bottom: 10px; /* Espacio antes de la línea */
+  transition: all 0.3s ease; /* Anima cambios suavemente */
+}
+
+/* Efecto al pasar el mouse sobre el título */
+.footer-section:hover h3 {
+  color: #ffa860; /* Naranja más claro */
+  border-bottom-color: #ff8c42; /* Línea más opaca */
+}
+
+/* PARTE 18: ITEMS DE CONTACTO (EMAIL, TELÉFONO, DIRECCIÓN) */
+.contact-item {
+  display: flex; /* Icono y texto lado a lado */
+  align-items: center; /* Centra verticalmente */
+  gap: 12px; /* Espacio entre icono y texto */
+  margin-bottom: 15px; /* Espacio debajo de cada item */
+  padding: 10px; /* Espacio interior */
+  border-radius: 8px; /* Bordes redondeados */
+  transition: all 0.3s ease; /* Anima cambios */
+}
+
+/* Efecto al pasar el mouse sobre item de contacto */
+.contact-item:hover {
+  background: rgba(255, 140, 66, 0.1); /* Fondo naranja muy suave */
+  transform: translateX(5px); /* Se desplaza a la derecha */
+}
+
+/* PARTE 19: ICONO EN ITEMS DE CONTACTO */
+.contact-item .icon {
+  font-size: 1.2rem; /* Tamaño grande */
+  min-width: 25px; /* Espacio mínimo para el icono */
+}
+
+/* PARTE 20: TEXTO EN ITEMS DE CONTACTO */
+.contact-item span {
+  font-size: 0.95rem; /* Tamaño normal */
+  line-height: 1.5; /* Espaciado entre líneas */
+}
+
+/* PARTE 21: LISTA DE ENLACES (MISIÓN, VISIÓN, PROGRAMAS, SERVICIOS) */
+.footer-links {
+  list-style: none; /* Elimina los puntos de lista */
+  padding: 0; /* Elimina relleno */
+  margin: 0; /* Elimina márgenes */
+}
+
+/* PARTE 22: ITEMS DE LA LISTA DE ENLACES */
+.footer-links li {
+  margin-bottom: 12px; /* Espacio debajo de cada enlace */
+}
+
+/* PARTE 23: ESTILOS DE LOS ENLACES EN EL FOOTER */
+.footer-links a {
+  color: #b8d4ff; /* Azul claro para los enlaces */
+  text-decoration: none; /* Quita subrayado */
+  font-size: 0.95rem; /* Tamaño normal */
+  transition: all 0.3s ease; /* Anima cambios */
+  display: inline-block;
+  position: relative;
+}
+
+/* Línea que aparece debajo del enlace al pasar el mouse */
+.footer-links a::after {
+  content: ''; /* Crea un elemento invisible */
+  position: absolute;
+  bottom: -3px; /* Posición debajo del texto */
+  left: 0;
+  width: 0; /* Comienza sin ancho */
+  height: 2px;
+  background: #ff8c42; /* Línea naranja */
+  transition: width 0.3s ease; /* Anima el ancho */
+}
+
+/* Efecto al pasar el mouse sobre un enlace */
+.footer-links a:hover {
+  color: #ff8c42; /* Cambia a naranja */
+}
+
+/* Al hover, la línea se expande */
+.footer-links a:hover::after {
+  width: 100%; /* La línea ocupa todo el ancho del texto */
+}
+
+/* PARTE 24: CONTENEDOR DE ICONOS DE REDES SOCIALES */
+.social-links {
+  display: flex; /* Coloca los iconos en fila */
+  gap: 15px; /* Espacio entre iconos */
+  margin-top: 15px; /* Espacio arriba */
+}
+
+/* PARTE 25: ESTILOS DE LOS ICONOS DE REDES SOCIALES */
+.social-icon {
+  width: 45px; /* Ancho del círculo */
+  height: 45px; /* Alto del círculo */
+  display: flex; /* Centra el contenido */
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 140, 66, 0.2); /* Fondo naranja muy suave */
+  border: 2px solid #ff8c42; /* Borde naranja */
+  border-radius: 50%; /* Forma circular */
+  color: #ff8c42; /* Texto naranja */
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275); /* Anima con efecto rebote */
+  cursor: pointer;
+}
+
+/* Efecto al pasar el mouse sobre un icono social */
+.social-icon:hover {
+  background: #ff8c42; /* Fondo naranja sólido */
+  color: white; /* Texto blanco */
+  transform: translateY(-5px) scale(1.1); /* Sube y agranda */
+  box-shadow: 0 10px 25px rgba(255, 140, 66, 0.4); /* Sombra naranja */
+}
+
+/* PARTE 26: SECCIÓN INFERIOR DEL FOOTER */
+.footer-bottom {
+  text-align: center; /* Centra el contenido */
+  border-top: 1px solid rgba(255, 255, 255, 0.1); /* Línea separadora suave */
+  padding-top: 30px; /* Espacio arriba */
+}
+
+/* PARTE 27: PÁRRAFOS EN LA SECCIÓN INFERIOR */
+.footer-bottom p {
+  margin: 10px 0; /* Espacio arriba y abajo */
+  font-size: 0.9rem; /* Tamaño pequeño */
+  color: #b8d4ff; /* Azul claro */
+}
+
+/* PARTE 28: TEXTO DE REDES SOCIALES DESTACADO */
+.social-text {
+  color: #ff8c42; /* Naranja para destacar */
+  font-weight: 600; /* Texto más grueso */
+}
+
+/* PARTE 29: PRIMER PÁRRAFO DE DERECHOS RESERVADOS */
+.footer-bottom p:first-child {
+  color: #ffffff; /* Blanco puro */
+  font-size: 0.95rem; /* Tamaño ligeramente mayor */
+}
+
+/* ======== BARRA DE NAVEGACIÓN DESPLEGABLE (DROPDOWN) ======== */
+/* PARTE 30: ESTILOS DE ITEMS DE LA NAVEGACIÓN */
+nav ul li {
+  position: relative; /* Permite posicionar elementos dentro de él */
+}
+
+/* PARTE 31: ESTILOS DE LOS ENLACES DE NAVEGACIÓN */
+nav ul li a {
+  display: block;
+  padding: 12px 18px; /* Espacio interior */
+  text-decoration: none;
+  color: #1a2a4a; /* Azul oscuro */
+  font-weight: 600;
+  transition: all 0.3s ease; /* Anima cambios */
+  border-radius: 8px; /* Bordes redondeados */
+  position: relative;
+}
+
+/* PARTE 32: LÍNEA QUE APARECE DEBAJO DEL ENLACE AL PASAR EL MOUSE */
+nav ul li a::after {
+  content: ''; /* Crea un elemento invisible */
+  position: absolute;
+  bottom: 0; /* En la parte inferior */
+  left: 50%;
+  width: 0; /* Comienza sin ancho */
+  height: 3px;
+  /* Gradiente de naranja a azul */
+  background: linear-gradient(90deg, #ff8c42, #0066cc);
+  border-radius: 2px;
+  transition: all 0.3s ease; /* Anima el ancho */
+  transform: translateX(-50%); /* Centra la línea */
+}
+
+/* Al pasar el mouse, la línea se expande */
+nav ul li a:hover::after {
+  width: 80%; /* Ocupa el 80% del ancho */
+}
+
+/* Efecto al pasar el mouse sobre un enlace */
+nav ul li a:hover {
+  background: rgba(255, 140, 66, 0.1); /* Fondo naranja muy suave */
+  color: #ff8c42; /* Texto naranja */
+}
+
+/* PARTE 33: ESTILOS DEL MENÚ DESPLEGABLE */
+.dropdown-menu {
+  display: none; /* Inicialmente está oculto */
+  position: absolute;
+  top: 100%; /* Se posiciona debajo del enlace principal */
+  left: 0;
+  /* Gradiente suave del menú */
+  background: linear-gradient(135deg, #ffffff 0%, #f8fbff 100%);
+  /* Sombra para dar profundidad */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  list-style: none;
+  padding: 12px 0;
+  margin: 8px 0 0 0; /* Pequeño espacio entre enlace y menú */
+  z-index: 1000; /* Se coloca encima de otros elementos */
+  border-radius: 10px; /* Bordes redondeados */
+  min-width: 200px; /* Ancho mínimo */
+  border-top: 4px solid #ff8c42; /* Línea naranja arriba */
+  /* Animación de aparición suave */
+  animation: slideDown 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+/* PARTE 34: ANIMACIÓN DE DESLIZAMIENTO DEL MENÚ */
+@keyframes slideDown {
+  from {
+    opacity: 0; /* Comienza invisible */
+    transform: translateY(-10px); /* Comienza arriba */
+  }
+  to {
+    opacity: 1; /* Termina visible */
+    transform: translateY(0); /* Termina en su posición */
+  }
+}
+
+/* PARTE 35: ITEMS DEL MENÚ DESPLEGABLE */
+.dropdown-menu li {
+  margin: 0; /* Sin márgenes */
+}
+
+/* PARTE 36: ENLACES DENTRO DEL MENÚ DESPLEGABLE */
+.dropdown-menu li a {
+  padding: 12px 25px; /* Espacio interior mayor */
+  color: #1a2a4a; /* Azul oscuro */
+  white-space: nowrap; /* El texto no se quiebra en dos líneas */
+  display: flex; /* Coloca icono y texto lado a lado */
+  align-items: center;
+  border-radius: 0; /* Sin bordes redondeados */
+  font-weight: 500;
+  position: relative;
+}
+
+/* PARTE 37: FLECHA QUE APARECE AL PASAR EL MOUSE */
+.dropdown-menu li a::before {
+  content: '→'; /* Símbolo de flecha */
+  margin-right: 10px; /* Espacio después de la flecha */
+  opacity: 0; /* Comienza invisible */
+  transition: all 0.3s ease; /* Anima la aparición */
+}
+
+/* Efecto al pasar el mouse sobre item del menú */
+.dropdown-menu li a:hover {
+  background: rgba(255, 140, 66, 0.15); /* Fondo naranja suave */
+  color: #ff8c42; /* Texto naranja */
+  padding-left: 35px; /* Se desplaza a la derecha */
+}
+
+/* La flecha aparece al hacer hover */
+.dropdown-menu li a:hover::before {
+  opacity: 1; /* Se hace visible */
+}
+
+/* Oculta la línea de hover del menú principal */
+.dropdown-menu li a:hover::after {
+  display: none;
+}
+
+/* PARTE 38: MOSTRAR EL MENÚ AL PASAR EL MOUSE */
+.dropdown:hover .dropdown-menu {
+  display: block; /* Muestra el menú cuando se pasa el mouse */
+}
